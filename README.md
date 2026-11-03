@@ -77,4 +77,4 @@ Right now the goggles only support one enrolled fingerprint. A next step would b
 
 ## Author
 
-Nikhil Gaurav, B.Tech ECE, Andhra University
+BTECH ECE PRIYANSHU SAYALA 
